@@ -1,0 +1,25 @@
+{
+  "name": "tunee",
+  "displayName": "Tunee",
+  "description": "AI music & music video MCP. Chat to create music, videos, images, voice & sound effects. Refine it.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tunee"
+  },
+  "homepage": "https://www.tunee.ai",
+  "repository": "https://github.com/tuneeai/tunee-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["music", "image", "video", "voice", "sound-effects", "mcp"],
+  "logo": "assets/logo.svg",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "TUNEE_MCP_API_KEY": {
+        "type": "string",
+        "title": "Tunee MCP API key",
+        "description": "Generate it at https://www.tunee.ai/home/mcp (starts with sk-tunee-). Paste only the key, without \"Bearer\". Generations are billed to that account's credits."
+      }
+    },
+    "required": ["TUNEE_MCP_API_KEY"]
+  }
+}

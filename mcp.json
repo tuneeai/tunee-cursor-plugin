@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tunee": {
+      "url": "https://mcp.tunee.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TUNEE_MCP_API_KEY}"
+      }
+    }
+  }
+}
